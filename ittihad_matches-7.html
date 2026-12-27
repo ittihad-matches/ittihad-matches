@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>مواعيد الاتحاد | Ittihad Matches</title>
+<style>
+:root{--yellow:#f5c400;--gold:#ffdd55;--black:#101010;--card:#1a1a1a;--muted:#b8b8b8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:#fff;font-family:Tahoma,Arial,sans-serif;background:#0d0d0d;background-image:radial-gradient(circle at 100% 0,#f5c40022,transparent 40%),radial-gradient(circle at 0 60%,#f5c40014,transparent 35%),repeating-linear-gradient(45deg,transparent 0 22px,#ffffff05 22px 44px)}
+.wrap{max-width:850px;margin:auto}
+.stripes{height:10px;background:repeating-linear-gradient(90deg,var(--yellow) 0 28px,#000 28px 56px)}
+header{padding:30px 18px;text-align:center;background:linear-gradient(160deg,#2b2400,#090909 70%);position:relative;overflow:hidden}
+header:before,header:after{content:"";position:absolute;width:180px;height:180px;border:18px solid #f5c40018;border-radius:50%}
+header:before{top:-80px;right:-60px}header:after{bottom:-90px;left:-50px}
+.badge{width:84px;height:84px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;font-size:28px;font-weight:bold;color:#111;background:repeating-linear-gradient(90deg,var(--yellow) 0 14px,var(--gold) 14px 28px);border:4px solid #000;box-shadow:0 0 0 3px var(--yellow),0 0 30px #f5c40066}
+h1{font-size:32px;margin:0;color:var(--yellow);text-shadow:0 3px 0 #000}
+.sub{color:var(--muted);font-size:14px;margin-top:8px}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:10px;background:#0d0d0df2;border-bottom:1px solid #3a3000}
+nav a{flex:1 0 auto;text-align:center;color:#fff;text-decoration:none;font-size:13px;padding:8px 14px;border:1px solid #4a3d00;border-radius:30px}
+nav a:hover{background:var(--yellow);color:#000}
+main{max-width:850px;margin:auto;padding:0 15px}
+section{scroll-margin-top:65px}
+h2{font-size:19px;margin:30px 0 13px;display:flex;align-items:center;gap:10px}
+h2:after{content:"";flex:1;height:2px;background:linear-gradient(to left,var(--yellow),transparent)}
+.card{background:var(--card);border:1px solid #333;border-radius:18px;padding:18px;margin-bottom:12px;box-shadow:0 8px 20px #0007}
+.next{border:2px solid var(--yellow);background:linear-gradient(145deg,#332b00,#171717);box-shadow:0 0 28px #f5c40030}
+.label{color:var(--yellow);font-size:13px;font-weight:bold;text-align:center}
+.match{display:flex;align-items:center;text-align:center;gap:10px;margin:18px 0}
+.team{flex:1;font-size:19px;font-weight:bold}
+.shirt{width:56px;height:56px;margin:0 auto 9px;border-radius:50%;display:grid;place-items:center;background:#111;border:2px solid #555;font-size:26px}
+.vs{color:#000;background:var(--yellow);border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-weight:bold;font-size:13px}
+.details{text-align:center;color:var(--muted);font-size:14px;line-height:2}
+.timer,.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.stats{grid-template-columns:repeat(3,1fr)}
+.unit{background:#0e0e0e;border:1px solid #4a3d00;border-radius:12px;padding:12px 4px;text-align:center}
+.unit b{display:block;color:var(--yellow);font-size:23px}
+.unit span{font-size:11px;color:var(--muted)}
+.item{display:flex;align-items:center;gap:13px;border-right:5px solid var(--yellow)}
+.num{font-size:20px;color:var(--yellow);font-weight:bold}
+.grow{flex:1}
+.title{font-weight:bold}
+.meta{color:var(--muted);font-size:12px;margin-top:6px;line-height:1.7}
+.tag{display:inline-block;background:#f5c40022;color:var(--yellow);font-size:11px;padding:3px 9px;border-radius:20px;margin-top:7px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.stadium{padding:0;overflow:hidden;margin:0}
+.pitch{height:90px;background:repeating-linear-gradient(90deg,#176b32 0 30px,#1c7a3a 30px 60px);display:grid;place-items:center;position:relative}
+.pitch:before{content:"";position:absolute;inset:10px;border:2px solid #fff8}
+.pitch:after{content:"";width:46px;height:46px;border:2px solid #fff8;border-radius:50%}
+.body{padding:14px}
+.btn{display:block;text-align:center;margin-top:12px;padding:10px;border-radius:11px;background:var(--yellow);color:#000;font-weight:bold;font-size:13px;text-decoration:none}
+.chant{text-align:center;font-size:22px;font-weight:bold;color:var(--yellow)}
+.empty{text-align:center;color:var(--muted);line-height:1.9;padding:14px}
+.note{font-size:12px;color:#999;line-height:1.9}
+footer{text-align:center;color:#888;font-size:12px;padding:25px 12px}
+</style>
+</head>
+<body>
+<div class="stripes"></div>
+<header><div class="wrap">
+  <div class="badge">IT</div>
+  <h1>مواعيد الاتحاد</h1>
+  <div class="sub">كل مباريات العميد في مكان واحد 🟡⚫</div>
+</div></header>
+<div class="stripes"></div>
+<nav>
+  <a href="#next">القادمة</a><a href="#schedule">الجدول</a><a href="#stadiums">الملاعب</a><a href="#club">النادي</a><a href="#about">عن الموقع</a>
+</nav>
+<main>
+  <section id="next">
+    <h2>🏆 المباراة القادمة</h2>
+    <div class="card next" id="nextCard"><div class="empty">لا توجد مباراة قادمة مضافة حاليًا.</div></div>
+  </section>
+  <section id="schedule">
+    <h2>📅 جدول المباريات</h2>
+    <div id="fixtures"><div class="card empty">لا توجد مباريات مضافة حاليًا.</div></div>
+  </section>
+  <section id="stadiums">
+    <h2>🏟️ أماكن الملاعب</h2>
+    <div class="grid" id="stadiumList"></div>
+  </section>
+  <section id="club">
+    <h2>🐯 نادي الاتحاد</h2>
+    <div class="card">
+      <div class="chant">العميد 💛🖤</div>
+      <div class="stats">
+        <div class="unit"><b>1927</b><span>سنة التأسيس</span></div>
+        <div class="unit"><b>جدة</b><span>المدينة</span></div>
+        <div class="unit"><b>🐯</b><span>النمور</span></div>
+      </div>
+    </div>
+  </section>
+  <section id="about">
+    <h2>ℹ️ عن الموقع</h2>
+    <div class="card">
+      <div class="title" style="color:var(--yellow)">مع الاتحاد دائمًا 💛</div>
+      <div class="note">موقع بسيط لمتابعة مواعيد مباريات نادي الاتحاد. تأكد من الموعد والملعب من الجهة المنظمة، فقد تتغير.</div>
+    </div>
+  </section>
+</main>
+<footer>صُنع لعشاق نادي الاتحاد • Ittihad Matches</footer>
+<div class="stripes"></div>
+<script>
+const stadiums = {
+  "مدينة الأمير عبدالله الفيصل الرياضية": {city:"جدة"},
+  "ملعب نادي الحزم": {city:"الرس، القصيم"},
+  "ملعب الإنماء": {city:"جدة، مدينة الملك عبدالله الرياضية"}
+};
+const matches = [
+  {opponent:"التعاون", date:"2026-12-31T20:00:00+03:00", competition:"دوري روشن", venue:"مدينة الأمير عبدالله الفيصل الرياضية"},
+  {opponent:"الخلود", date:"2027-01-07T18:10:00+03:00", competition:"دوري روشن", venue:"ملعب نادي الحزم"},
+  {opponent:"القادسية", date:"2027-01-15T20:00:00+03:00", competition:"دوري روشن", venue:"ملعب الإنماء"}
+];
+const $ = id => document.getElementById(id);
+const mapUrl = name => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(name + ' ' + (stadiums[name]?.city || ''));
+const dateText = v => new Date(v).toLocaleString('ar-SA-u-ca-gregory',{timeZone:'Asia/Riyadh',weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'});
+$('stadiumList').innerHTML = Object.entries(stadiums).map(([name,s]) => `
+  <div class="card stadium"><div class="pitch"></div><div class="body">
+    <div class="title">${name}</div><div class="meta">📍 ${s.city}</div>
+    <a class="btn" href="${mapUrl(name)}" target="_blank" rel="noopener">افتح الموقع في الخريطة 🗺️</a>
+  </div></div>`).join('');
+const upcoming = matches.filter(m => new Date(m.date) >= new Date()).sort((a,b) => new Date(a.date) - new Date(b.date));
+if (upcoming.length) {
+  const m = upcoming[0];
+  $('nextCard').innerHTML = `<div class="label">⭐ ${m.competition} ⭐</div>
+    <div class="match"><div class="team"><div class="shirt">🐯</div>الاتحاد</div><div class="vs">ضد</div><div class="team"><div class="shirt">⚽</div>${m.opponent}</div></div>
+    <div class="details">🗓️ ${dateText(m.date)}<br>🏟️ ${m.venue}</div>
+    <div class="timer" id="timer"></div>
+    <a class="btn" href="${mapUrl(m.venue)}" target="_blank" rel="noopener">📍 موقع الملعب</a>`;
+  const tick = () => {
+    const d = new Date(m.date) - new Date();
+    if (d <= 0) { $('timer').innerHTML = '<div class="unit" style="grid-column:1/-1"><b>حان موعد المباراة 🔥</b></div>'; return; }
+    $('timer').innerHTML = [[d/86400000,'يوم'],[d/3600000%24,'ساعة'],[d/60000%60,'دقيقة'],[d/1000%60,'ثانية']]
+      .map(([n,t]) => `<div class="unit"><b>${Math.floor(n)}</b><span>${t}</span></div>`).join('');
+  };
+  tick(); setInterval(tick, 1000);
+  $('fixtures').innerHTML = upcoming.map((x,i) => `
+    <div class="card item"><div class="num">${i+1}</div><div class="grow">
+      <div class="title">الاتحاد × ${x.opponent}</div>
+      <div class="meta">${dateText(x.date)}<br>🏟️ <a style="color:inherit" href="${mapUrl(x.venue)}" target="_blank" rel="noopener">${x.venue}</a></div>
+      <span class="tag">${x.competition}</span></div></div>`).join('');
+}
+</script>
+</body>
+</html>
